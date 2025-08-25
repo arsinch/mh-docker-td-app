@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Список дел</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>Мои дела</h1>
+        <div class="add">
+          <input id="new-todo" type="text" placeholder="Что нужно сделать?" autocomplete="off" />
+          <button id="add-btn" aria-label="Добавить">Добавить</button>
+        </div>
+      </header>
+
+      <section class="controls">
+        <div class="filters" role="tablist" aria-label="Фильтр задач">
+          <button class="filter active" data-filter="all" role="tab" aria-selected="true">Все</button>
+          <button class="filter" data-filter="active" role="tab" aria-selected="false">Активные</button>
+          <button class="filter" data-filter="completed" role="tab" aria-selected="false">Выполненные</button>
+        </div>
+        <div class="meta">
+          <span id="counter">0 задач</span>
+          <button id="clear-completed" class="link" aria-label="Очистить выполненные">Очистить выполненные</button>
+        </div>
+      </section>
+
+      <ul id="todo-list" class="list" aria-live="polite"></ul>
+
+      <footer class="footer">
+        <span>Сохраняется локально • JavaScript</span>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
+
